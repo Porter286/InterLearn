@@ -1,0 +1,24 @@
+{
+  "postgresql": "17.12",
+  "alembic_head": "0008_retire_material_imports",
+  "dump": {
+    "path": "database/interlearn-demo.dump",
+    "bytes": 90076,
+    "sha256": "e08bf29566293450a441a75c3b4c0e77d99a5bd49163d2f2c933bfeafe77f5da"
+  },
+  "hosted_files": [
+    {
+      "storage_key": "8b4109a2c85c4987b44b1c10cbdec3f1.pdf",
+      "bytes": 2688,
+      "sha256": "5fe00f08caf40c91876099983624448b844176bcd69a0f2d3f84bcfbffe0c55c",
+      "version_id": 4,
+      "version": 1,
+      "resource_id": 4,
+      "path": "storage/8b4109a2c85c4987b44b1c10cbdec3f1.pdf"
+    }
+  ],
+  "sample_video": {
+    "path": "frontend/public/demo/sql-join.mp4",
+    "sha256": "34d39922b1f276c93a7f418c288bdc2e867df96b75bca74b6ea6ec30174910a7"
+  }
+}
