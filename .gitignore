@@ -1,0 +1,47 @@
+# Local settings and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.secrets/
+
+# Python and JavaScript tooling
+.venv/
+venv/
+node_modules/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+*.tsbuildinfo
+
+# Local databases, uploads, and backups
+.local/
+pgdata/
+*.db
+*.sqlite
+*.sqlite3
+*.dump
+*.backup
+*.bak
+!database/interlearn-demo.dump
+storage/*
+!storage/8b4109a2c85c4987b44b1c10cbdec3f1.pdf
+
+# Logs, build output and editor files
+*.log
+*.tmp
+*.swp
+build/
+dist/
+coverage/
+.vite/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
